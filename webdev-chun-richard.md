@@ -10,7 +10,7 @@ I don't have much experience with CS and so far, I have only worked on small pro
 
 This Repository is to store and display all my work in CS5610 Web Development.
 
-Links:
+Useful Links:
 
 Github: https://github.com/richardcsj/webdev-chun-richard
 Heroku: https://webdev-chun-richard.herokuapp.com/
