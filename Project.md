@@ -41,19 +41,24 @@ For Administrations:
 For property owners: 
 * Rent out his property to a tenant
 * Get paid every month from a tenant
+
 For tenants: 
 * Rent a property from a property landlord
 * Have their account validated by administrator
+
 For Administrations:
 * Validate the owner’s account
 * Validate the tenant’s account
+
 ## relations of users with domain objects
 For landlords 
 * Owns a user account that he logs to.
 * Owns a property to rent out
+
 For tenants: 
 * Rents a property 
 * Rate and review a property
+
 For Administrations:
 * Validate an account
 * Validate posts on property rentals
@@ -62,16 +67,20 @@ For Administrations:
 For Property: 
 * Owned by a user
 * Accepted by an Administrator
+
 For User: 
 * Owns/Rent a property
 * Validated by an Administrator
+
 For Administrator: 
 * Validate a user
 * Validate a property
 * Validate a review
+
 For Rate: 
 * Posted by user
 * Belongs to a property
+
 For Review: 
 * Posted by user
 * Belongs to a property
