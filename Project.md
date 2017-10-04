@@ -26,14 +26,17 @@ For property owners:
 * Find tenants quickly and easily
 * Have a more clear idea what people think about their properties by ratings and review system
 * Know what other landlords are proposing to compare prices and benefits
+
 For tenants: 
 * Find a property to rent online without walking out of the door
 * Decide for the right place according to their budget
 * Keep themselves updated on new listings
+
 For Administrations:
 * Build a large database so they can explore new businesses
 * Charge commission for the services they provide
 * Provide spots on website for advertising
+
 ## Relations of users with other users
 For property owners: 
 * Rent out his property to a tenant
