@@ -23,53 +23,53 @@ As an interesting API, we suggest Google maps API for our website. It will help 
 
 ## Goals to accomplish using our website
 For property owners: 
-•	Find tenants quickly and easily
-•	Have a more clear idea what people think about their properties by ratings and review system
-•	Know what other landlords are proposing to compare prices and benefits
+* Find tenants quickly and easily
+* Have a more clear idea what people think about their properties by ratings and review system
+* Know what other landlords are proposing to compare prices and benefits
 For tenants: 
-•	Find a property to rent online without walking out of the door
-•	Decide for the right place according to their budget
-•	Keep themselves updated on new listings
+* Find a property to rent online without walking out of the door
+* Decide for the right place according to their budget
+* Keep themselves updated on new listings
 For Administrations:
-•	Build a large database so they can explore new businesses
-•	Charge commission for the services they provide
-•	Provide spots on website for advertising
-Relations of users with other users
+* Build a large database so they can explore new businesses
+* Charge commission for the services they provide
+* Provide spots on website for advertising
+## Relations of users with other users
 For property owners: 
-•	Rent out his property to a tenant
-•	Get paid every month from a tenant
+* Rent out his property to a tenant
+* Get paid every month from a tenant
 For tenants: 
-•	Rent a property from a property landlord
-•	Have their account validated by administrator
+* Rent a property from a property landlord
+* Have their account validated by administrator
 For Administrations:
-•	Validate the owner’s account
-•	Validate the tenant’s account
-relations of users with domain objects
+* Validate the owner’s account
+* Validate the tenant’s account
+## relations of users with domain objects
 For landlords 
-•	Owns a user account that he logs to.
-•	Owns a property to rent out
+* Owns a user account that he logs to.
+* Owns a property to rent out
 For tenants: 
-•	Rents a property 
-•	Rate and review a property
+* Rents a property 
+* Rate and review a property
 For Administrations:
-•	Validate an account
-•	Validate posts on property rentals
+* Validate an account
+* Validate posts on property rentals
 
 ## relations of domain objects with domain objects
 For Property: 
-•	Owned by a user
-•	Accepted by an Administrator
+* Owned by a user
+* Accepted by an Administrator
 For User: 
-•	Owns/Rent a property
-•	Validated by an Administrator
+* Owns/Rent a property
+* Validated by an Administrator
 For Administrator: 
-•	Validate a user
-•	Validate a property
-•	Validate a review
+* Validate a user
+* Validate a property
+* Validate a review
 For Rate: 
-•	Posted by user
-•	Belongs to a property
+* Posted by user
+* Belongs to a property
 For Review: 
-•	Posted by user
-•	Belongs to a property
-•	Validated by an administrator
+* Posted by user
+* Belongs to a property
+* Validated by an administrator
