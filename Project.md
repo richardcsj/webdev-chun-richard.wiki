@@ -9,17 +9,17 @@ As an interesting API, we suggest Google maps API for our website. It will help 
 
 ## Potential domain objects
 
-Property: it will represent the real property owned by someone who’s willing to rent it out: house, apartment, lofts, villas, etc.
-User: It will represent a customer’s account on the website with their credentials. User can be landlord or tenant.
-Administrator: A special user with privileges to manage the website and what users do.
-Rate: A mark from 0 to 5 stars that a user can give to a specific property
-Review: it represents what the user thinks about a specific property.
+* Property: it will represent the real property owned by someone who’s willing to rent it out: house, apartment, lofts, villas, etc.
+* User: It will represent a customer’s account on the website with their credentials. User can be landlord or tenant.
+* Administrator: A special user with privileges to manage the website and what users do.
+* Rate: A mark from 0 to 5 stars that a user can give to a specific property
+* Review: it represents what the user thinks about a specific property.
 
 ## Potential human users for your domain
 
-Landlords: people who own properties that are available for rent out.
-Tenants: people who will pay monthly rent to live in these properties.
-Administrators: people who manage the website and take commission after assigning a tenant to a property. 
+* Landlords: people who own properties that are available for rent out.
+* Tenants: people who will pay monthly rent to live in these properties.
+* Administrators: people who manage the website and take commission after assigning a tenant to a property. 
 
 ## Goals to accomplish using our website
 For property owners: 
